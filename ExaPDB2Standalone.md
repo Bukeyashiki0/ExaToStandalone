@@ -209,12 +209,9 @@ Dejarla cerrada, sin borrar, hasta que todas las PDBs estén migradas. Es el rol
 ## 7. Decomiso del Exadata
  
 ### 7.1 Comprobaciones previas
- 
 - [ ] Todas las PDBs migradas y validadas por las aplicaciones.
 - [ ] Sin conexiones recientes al Exadata: revisar `listener.log` (SCAN y locales) y la auditoría.
 - [ ] Ninguna otra base del parque tiene DB links apuntando al Exadata.
-- [ ] OEM, backups, GoldenGate, ETL y jobs externos reapuntados o dados de baja.
-- [ ] Requisitos de retención revisados.
 ### 7.2 Pasos
  
 1. Si hay que conservar algo, hacer un backup final RMAN de cada CDB **junto con el wallet TDE**. Sin wallet, el backup no se puede leer.
